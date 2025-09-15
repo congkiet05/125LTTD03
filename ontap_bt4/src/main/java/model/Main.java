@@ -13,8 +13,8 @@ import java.util.Scanner;
 // Main
 public class Main {
     public static void main(String[] args) {
-        TuyenSinh ql = new TuyenSinh();
-        Scanner sc = new Scanner(System.in);
+        TuyenSinh ql115 = new TuyenSinh();
+        Scanner sc115 = new Scanner(System.in);
         while (true) {
             System.out.println("\n===== MENU =====");
             System.out.println("1. Nhap thi sinh moi");
@@ -22,19 +22,19 @@ public class Main {
             System.out.println("3. Tim kiem theo so bao danh");
             System.out.println("0. Thoat");
             System.out.print("Chon: ");
-            int chon = Integer.parseInt(sc.nextLine());
+            int chon = Integer.parseInt(sc115.nextLine());
 
             switch (chon) {
                 case 1:
-                    ql.nhapThiSinh();
+                    ql115.nhapThiSinh();
                     break;
                 case 2:
-                    ql.hienThiTatCa();
+                    ql115.hienThiTatCa();
                     break;
                 case 3:
                     System.out.print("Nhap so bao danh can tim: ");
-                    String sbd = sc.nextLine();
-                    ql.timKiemTheoSBD(sbd);
+                    String sbd = sc115.nextLine();
+                    ql115.timKiemTheoSBD(sbd);
                     break;
                 case 0:
                     System.out.println("Tam biet!");

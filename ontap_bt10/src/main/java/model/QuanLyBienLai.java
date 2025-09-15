@@ -14,24 +14,24 @@ import java.util.Scanner;
 // Lop Main
 public class QuanLyBienLai {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        ArrayList<BienLai> dsBienLai = new ArrayList<>();
+        Scanner sc115 = new Scanner(System.in);
+        ArrayList<BienLai> ds115 = new ArrayList<>();
 
         System.out.print("Nhap so ho su dung dien: ");
-        int n = sc.nextInt();
+        int n = sc115.nextInt();
 
         for (int i = 0; i < n; i++) {
             System.out.println("\nNhap thong tin ho thu " + (i + 1) + ":");
             BienLai bl = new BienLai();
-            bl.nhap(sc);
-            dsBienLai.add(bl);
+            bl.nhap(sc115);
+            ds115.add(bl);
         }
 
         System.out.println("\n=== Danh sach bien lai da nhap ===");
-        for (BienLai bl : dsBienLai) {
+        for (BienLai bl : ds115) {
             bl.hienThi();
         }
 
-        sc.close();
+        sc115.close();
     }
 }

@@ -12,8 +12,8 @@ import java.util.Scanner;
  */
 public class Main {
     public static void main(String[] args) {
-        QLCB ql = new QLCB();
-        Scanner sc = new Scanner(System.in);
+        QLCB ql115 = new QLCB();
+        Scanner sc115 = new Scanner(System.in);
 
         while (true) {
             System.out.println("===== MENU =====");
@@ -22,19 +22,19 @@ public class Main {
             System.out.println("3. Hiển thị toàn bộ danh sách");
             System.out.println("0. Thoát");
             System.out.print("Chọn: ");
-            int chon = Integer.parseInt(sc.nextLine());
+            int chon = Integer.parseInt(sc115.nextLine());
 
             switch (chon) {
                 case 1:
-                    ql.nhapCanBo();
+                    ql115.nhapCanBo();
                     break;
                 case 2:
                     System.out.print("Nhập tên cần tìm: ");
-                    String ten = sc.nextLine();
-                    ql.timKiemTheoTen(ten);
+                    String ten = sc115.nextLine();
+                    ql115.timKiemTheoTen(ten);
                     break;
                 case 3:
-                    ql.hienThiDanhSach();
+                    ql115.hienThiDanhSach();
                     break;
                 case 0:
                     System.out.println("Kết thúc chương trình!");

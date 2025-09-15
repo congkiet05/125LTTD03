@@ -13,8 +13,8 @@ import java.util.Scanner;
 // Main
 public class Main {
     public static void main(String[] args) {
-        KhachSan ks = new KhachSan();
-        Scanner sc = new Scanner(System.in);
+        KhachSan ks115 = new KhachSan();
+        Scanner sc115 = new Scanner(System.in);
         while (true) {
             System.out.println("\n===== MENU =====");
             System.out.println("1. Nhap khach tro moi");
@@ -23,24 +23,24 @@ public class Main {
             System.out.println("4. Tinh tien tra phong theo CMND");
             System.out.println("0. Thoat");
             System.out.print("Chon: ");
-            int chon = Integer.parseInt(sc.nextLine());
+            int chon = Integer.parseInt(sc115.nextLine());
 
             switch (chon) {
                 case 1:
-                    ks.nhapKhachTro();
+                    ks115.nhapKhachTro();
                     break;
                 case 2:
-                    ks.hienThiTatCa();
+                    ks115.hienThiTatCa();
                     break;
                 case 3:
                     System.out.print("Nhap CMND khach muon xoa: ");
-                    String cmndXoa = sc.nextLine();
-                    ks.xoaKhachTro(cmndXoa);
+                    String cmndXoa = sc115.nextLine();
+                    ks115.xoaKhachTro(cmndXoa);
                     break;
                 case 4:
                     System.out.print("Nhap CMND khach muon tinh tien: ");
-                    String cmndTinh = sc.nextLine();
-                    ks.tinhTien(cmndTinh);
+                    String cmndTinh = sc115.nextLine();
+                    ks115.tinhTien(cmndTinh);
                     break;
                 case 0:
                     System.out.println("Tam biet!");

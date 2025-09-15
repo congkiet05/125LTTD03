@@ -13,14 +13,14 @@ import java.util.Scanner;
 // Main
 public class Main {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        KhuPho kp = new KhuPho();
-        kp.nhapDuLieu(sc);
+        Scanner sc115 = new Scanner(System.in);
+        KhuPho kp115 = new KhuPho();
+        kp115.nhapDuLieu(sc115);
 
         System.out.println("\n--- Tat ca thong tin ho dan ---");
-        kp.hienThiTatCa();
+        kp115.hienThiTatCa();
 
         System.out.println("\n--- Ho dan co nguoi mung thuong tho (80 tuoi) ---");
-        kp.hienThiThuongTho(2025);
+        kp115.hienThiThuongTho(2025);
     }
 }

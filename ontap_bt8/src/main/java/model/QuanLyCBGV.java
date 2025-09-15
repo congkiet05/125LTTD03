@@ -14,31 +14,31 @@ import java.util.Scanner;
 // Lop Main
 public class QuanLyCBGV {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        ArrayList<CBGV> ds = new ArrayList<>();
+        Scanner sc115 = new Scanner(System.in);
+        ArrayList<CBGV> ds115 = new ArrayList<>();
 
         System.out.print("Nhap so luong can bo giao vien: ");
-        int n = sc.nextInt();
+        int n = sc115.nextInt();
 
         for (int i = 0; i < n; i++) {
             System.out.println("\nNhap thong tin CBGV thu " + (i + 1) + ":");
             CBGV gv = new CBGV();
-            gv.nhap(sc);
-            ds.add(gv);
+            gv.nhap(sc115);
+            ds115.add(gv);
         }
 
         System.out.println("\n=== Danh sach CBGV ===");
-        for (CBGV gv : ds) {
+        for (CBGV gv : ds115) {
             gv.hienThi();
         }
 
         System.out.println("\n=== Danh sach CBGV co luong thuc linh >= 8,000,000 ===");
-        for (CBGV gv : ds) {
+        for (CBGV gv : ds115) {
             if (gv.tinhLuongThucLinh() >= 8000000) {
                 gv.hienThi();
             }
         }
 
-        sc.close();
+        sc115.close();
     }
 }
