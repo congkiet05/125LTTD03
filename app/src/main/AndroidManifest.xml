@@ -10,6 +10,19 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.BTMANHINHUD" />
+        android:theme="@style/Theme.BTMANHINHUD">
+    <!-- Activity mặc định mở khi chạy app -->
+        <activity
+            android:exported="true"
+            android:name=".PageLogin">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Activity đăng ký -->
+        <activity android:name=".PageRegister" />
+    </application>
 
 </manifest>
