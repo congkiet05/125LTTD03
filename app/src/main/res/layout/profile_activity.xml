@@ -5,6 +5,7 @@
     android:layout_width="match_parent"
     android:orientation="vertical"
     android:gravity="center"
+    android:padding="50dp"
     >
     <ImageView
         android:layout_width="100dp"
@@ -12,9 +13,11 @@
         android:src="@drawable/facebook_logo"></ImageView>
 
     <TextView
+        android:layout_gravity="left"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Profile"></TextView>
+        android:text="Profile"
+        ></TextView>
 
     <TextView
         android:layout_width="wrap_content"
